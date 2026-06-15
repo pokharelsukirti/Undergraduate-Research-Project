@@ -9,7 +9,7 @@ Thyroid dysfunction is a critical public health concern globally and within Nepa
 ## Key Findings
 
 - **Significant Association:** A Pearson’s Chi-Squared test revealed a statistically significant association ($\chi^{2}(1) = 4.317, p = 0.037$) between age brackets (20–40 vs. 40–60) and the presence of thyroid disorders, though the overall strength of association is weak (Cramer's V = 0.139).
-- **Predictive Modeling:** Logistic regression demonstrated that age is a statistically significant predictor of thyroid dysfunction. The odds of developing a thyroid disorder increase by 3.38% per year, effectively doubling over a 20-year span (Odds Ratio $pprox 1.94$).
+- **Predictive Modeling:** Logistic regression demonstrated that age is a statistically significant predictor of thyroid dysfunction. The odds of developing a thyroid disorder increase by 3.38% per year, effectively doubling over a 20-year span (Odds Ratio $Approx 1.94$).
 - **TSH and Severity:** Although aging is naturally associated with metabolic changes, no statistically significant differences in TSH levels or prescribed medication dosages were observed between the 20–40 and 40–60 age cohorts. This suggests that while age influences the *risk* of onset, it does not heavily impact *severity* or necessitate age-adjusted treatment thresholds within this demographic.
 - **Iodine Context:** The study notes a potential environmental link regarding excessive dietary iodine intake in Nepal through the Universal Salt Iodization program, establishing a baseline context for the high prevalence of autoimmune-driven thyroid abnormalities in the region.
 
