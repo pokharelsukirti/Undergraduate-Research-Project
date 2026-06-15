@@ -28,4 +28,6 @@ The analytical workflow was managed via Microsoft Excel and executed inside **R 
 - `README.md` - Project summary and repository documentation.
 
 ---
-*Note: This paper was prepared in accordance with the academic guidelines and research standards of Tri-Chandra Multiple Campus, Tribhuvan University.*
+*Note: This paper was prepared in accordance with the academic guidelines and research standards of Tri-Chandra Multiple Campus, Tribhuvan University.* 
+
+Merged
